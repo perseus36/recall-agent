@@ -1,0 +1,22 @@
+# Recall API Configuration
+# Bu dosyayı .env olarak kopyalayın ve gerçek değerlerinizi girin
+# ÖNEMLİ: .env dosyasını asla Git'e push etmeyin!
+
+RECALL_API_KEY=pk_live_your_actual_api_key_here
+
+# Trading Configuration
+DEFAULT_AMOUNT=100
+MAX_POSITION_SIZE=1000
+RISK_THRESHOLD=0.02
+STOP_LOSS_PERCENTAGE=0.05
+TAKE_PROFIT_PERCENTAGE=0.10
+MAX_TRADES_PER_HOUR=10
+
+# API Endpoints
+# Sandbox için: https://api.sandbox.competitions.recall.network
+# Production için: https://api.competitions.recall.network
+API_BASE_URL=https://api.sandbox.competitions.recall.network
+
+# Logging
+LOG_LEVEL=INFO
+
